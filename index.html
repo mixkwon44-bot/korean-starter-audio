@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Real Everyday Korean · Hangul Starter Pack — Audio</title>
+<meta name="description" content="Listen to the 15 audio tracks of the Real Everyday Korean — Hangul Starter Pack.">
+<meta name="theme-color" content="#FFFDF7">
+<link rel="apple-touch-icon" href="data:,">
+<style>
+  :root{
+    --ink:#211F1C; --ink-soft:#4A443C; --grey:#8B8177; --grey-l:#C6BEB4;
+    --pink:#FBD3DE; --pink-mid:#F7AEC4; --pink-deep:#EC7C9C;
+    --cream:#FFFDF7; --sky:#EAF6FD; --sky-deep:#8FC6E6;
+    --mint:#DCF3E7; --butter:#FFF2C2; --card:#FFFFFF;
+    --r:20px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(circle at 12px 12px, #A9D6EF 1.6px, transparent 1.7px) 0 0/28px 28px,
+      var(--cream);
+    color:var(--ink);
+    font:16px/1.5 "Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    padding:0 0 env(safe-area-inset-bottom);
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:18px 16px 40px}
+  header{text-align:center;padding:14px 0 6px}
+  .kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);font-weight:600}
+  h1{font-size:24px;line-height:1.2;margin:8px 0 2px;font-weight:800;letter-spacing:-.01em}
+  h1 span{display:block;font-size:14px;font-weight:600;color:var(--pink-deep);letter-spacing:.02em;margin-top:4px}
+  .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0 4px}
+  .chip{font-size:12px;font-weight:600;color:var(--ink);background:#fff;border:1.6px solid var(--ink);
+        border-radius:999px;padding:5px 12px}
+  /* ---------- now playing ---------- */
+  .now{
+    margin:16px 0 10px;background:var(--card);border:1.8px solid var(--ink);border-radius:var(--r);
+    box-shadow:4px 5px 0 rgba(33,31,28,.10);padding:16px;position:relative;overflow:hidden
+  }
+  .now:before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--pink-mid)}
+  .now-grid{display:flex;gap:14px;align-items:center}
+  .bigbtn{
+    flex:0 0 auto;width:74px;height:74px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--pink-deep);color:#fff;display:grid;place-items:center;
+    box-shadow:0 6px 16px rgba(236,124,156,.42);transition:transform .12s ease, background .2s
+  }
+  .bigbtn:active{transform:scale(.95)}
+  .bigbtn svg{width:30px;height:30px;fill:#fff}
+  .now-meta{min-width:0;flex:1}
+  .now-no{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--pink-deep);text-transform:uppercase}
+  .now-title{font-size:18px;font-weight:800;line-height:1.25;margin:2px 0 3px}
+  .now-sub{font-size:13px;color:var(--ink-soft)}
+  .now-time{font-size:12px;color:var(--grey);margin-top:6px;font-variant-numeric:tabular-nums}
+  .bar{position:relative;height:8px;border-radius:99px;background:var(--pink);margin:14px 0 4px;cursor:pointer}
+  .bar>i{position:absolute;inset:0 auto 0 0;width:0;border-radius:99px;background:var(--pink-deep);transition:width .15s linear}
+  .bar>b{position:absolute;top:50%;left:0;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;
+         background:#fff;border:2.4px solid var(--pink-deep);transition:left .15s linear}
+  .ctrls{display:flex;justify-content:space-between;align-items:center;margin-top:10px;gap:8px}
+  .iconbtn{border:1.6px solid var(--grey-l);background:#fff;border-radius:12px;padding:8px 12px;
+           font:inherit;font-size:13px;font-weight:600;color:var(--ink-soft);cursor:pointer;display:flex;
+           align-items:center;gap:6px}
+  .iconbtn:disabled{opacity:.4;cursor:default}
+  .rate{border:none;background:transparent;font:inherit;font-size:13px;font-weight:700;color:var(--pink-deep);cursor:pointer;padding:6px}
+  /* ---------- list ---------- */
+  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);
+     margin:22px 4px 10px;font-weight:700}
+  ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+  li button{
+    width:100%;display:flex;align-items:center;gap:12px;text-align:left;font:inherit;cursor:pointer;
+    background:#fff;border:1.6px solid #EDE7DC;border-radius:16px;padding:12px 14px;color:inherit;
+    transition:border-color .15s, transform .1s
+  }
+  li button:active{transform:scale(.995)}
+  li.on button{border-color:var(--pink-deep);background:#FFFAFB;box-shadow:0 3px 0 rgba(236,124,156,.18)}
+  .no{flex:0 0 auto;width:34px;height:34px;border-radius:50%;background:var(--pink);
+      display:grid;place-items:center;font-size:13px;font-weight:800;color:var(--ink)}
+  li.on .no{background:var(--pink-deep);color:#fff}
+  .t{min-width:0;flex:1}
+  .t b{display:block;font-size:15px;font-weight:700;line-height:1.3}
+  .t i{display:block;font-style:normal;font-size:12.5px;color:var(--grey);margin-top:2px}
+  .dur{flex:0 0 auto;font-size:12px;color:var(--grey);font-variant-numeric:tabular-nums}
+  .eq{display:none;gap:2px;align-items:flex-end;height:14px;margin-right:2px}
+  li.on.playing .eq{display:flex}
+  li.on.playing .dur{display:none}
+  .eq s{display:block;width:3px;background:var(--pink-deep);border-radius:2px;animation:bounce .9s ease-in-out infinite}
+  .eq s:nth-child(1){height:5px;animation-delay:0s}
+  .eq s:nth-child(2){height:12px;animation-delay:.18s}
+  .eq s:nth-child(3){height:8px;animation-delay:.36s}
+  @keyframes bounce{0%,100%{transform:scaleY(.5)}50%{transform:scaleY(1)}}
+  footer{margin-top:26px;text-align:center;font-size:12px;color:var(--grey);line-height:1.7}
+  footer a{color:var(--pink-deep);text-decoration:none;font-weight:600}
+  .note{margin-top:14px;background:var(--mint);border-radius:16px;padding:12px 14px;font-size:13px;color:var(--ink-soft)}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Real Everyday Korean</div>
+    <h1>Hangul Starter Pack<span>15 audio tracks · 17 minutes</span></h1>
+    <div class="chips">
+      <span class="chip">Listen &amp; repeat</span>
+      <span class="chip">Slow → natural</span>
+      <span class="chip">Made in Seoul</span>
+    </div>
+  </header>
+
+  <section class="now" id="now">
+    <div class="now-grid">
+      <button class="bigbtn" id="big" aria-label="Play">
+        <svg id="bigIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+      </button>
+      <div class="now-meta">
+        <div class="now-no" id="nowNo">Track 01</div>
+        <div class="now-title" id="nowTitle">The 14 basic consonants</div>
+        <div class="now-sub" id="nowSub">ㄱ → ㅅ · name + sound + word</div>
+        <div class="now-time" id="nowTime">0:00 / 0:52</div>
+      </div>
+    </div>
+    <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <i id="fill"></i><b id="knob"></b>
+    </div>
+    <div class="ctrls">
+      <button class="iconbtn" id="prev">◀&nbsp;Prev</button>
+      <button class="rate" id="rate">1× speed</button>
+      <button class="iconbtn" id="next">Next&nbsp;▶</button>
+    </div>
+  </section>
+
+  <h2>All 15 tracks</h2>
+  <ul id="list"></ul>
+
+  <div class="note">Tip: slow the track down with <b>1× speed</b> if a sound feels too fast. Repeat each line out loud — the pack is built for shadowing.</div>
+
+  <footer>
+    From <b>Real Everyday Korean · Hangul Starter Pack</b><br>
+    30 printable pages + these 15 tracks · A4 &amp; US Letter
+  </footer>
+</div>
+
+<audio id="au" preload="metadata" playsinline></audio>
+
+<script>
+const TRACKS = [
+  ["01","01_consonants_1.mp3","The 14 basic consonants","ㄱ → ㅅ · name + sound + word",52],
+  ["02","02_consonants_2.mp3","The 14 basic consonants","ㅇ → ㅎ · name + sound + word",47],
+  ["03","03_tense.mp3","The 5 tense consonants","ㄲ ㄸ ㅃ ㅆ ㅉ · plain vs tense",56],
+  ["04","04_vowels.mp3","The 10 basic vowels","ㅏ ㅑ ㅓ ㅕ ㅗ ㅛ ㅜ ㅠ ㅡ ㅣ",57],
+  ["05","05_vowels_2.mp3","Combined vowels","ㅐ ㅔ ㅚ ㅟ ㅢ ㅘ ㅙ ㅝ ㅞ",52],
+  ["06","06_batchim.mp3","Batchim · the 7 final sounds","only 7 sounds, ever",91],
+  ["07","07_sound_changes.mp3","Sound changes you will hear","6 rules, before and after",53],
+  ["08","08_drama_1.mp3","K-drama lines 1–10","slow, then natural speed",74],
+  ["09","09_drama_2.mp3","K-drama lines 11–20","slow, then natural speed",71],
+  ["10","10_drama_3.mp3","K-drama lines 21–30","slow, then natural speed",71],
+  ["11","11_greetings.mp3","Greetings & small talk","16 lines, with the replies",73],
+  ["12","12_cafe.mp3","Café & restaurant","ordering, no ice, the bill",75],
+  ["13","13_travel.mp3","Travel & transport","taxi, subway, hotel, help",69],
+  ["14","14_numbers.mp3","Numbers & money","sino-Korean + native Korean",62],
+  ["15","15_loanwords.mp3","Read-along · 24 words you know","slow reading drill",112]
+];
+
+const au = document.getElementById('au');
+const list = document.getElementById('list');
+const nowNo = document.getElementById('nowNo');
+const nowTitle = document.getElementById('nowTitle');
+const nowSub = document.getElementById('nowSub');
+const nowTime = document.getElementById('nowTime');
+const fill = document.getElementById('fill');
+const knob = document.getElementById('knob');
+const bar = document.getElementById('bar');
+const big = document.getElementById('big');
+const bigIcon = document.getElementById('bigIcon');
+const rateBtn = document.getElementById('rate');
+const RATES = [1, 0.75, 0.5];
+let rateIdx = 0;
+let cur = -1;
+
+const fmt = s => (isFinite(s) ? Math.floor(s/60) + ':' + String(Math.floor(s%60)).padStart(2,'0') : '0:00');
+const PLAY = '<path d="M8 5.5v13l11-6.5z"/>';
+const PAUSE = '<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>';
+
+TRACKS.forEach(([no,file,title,sub,dur], i) => {
+  const li = document.createElement('li');
+  li.dataset.i = i;
+  li.innerHTML = `<button type="button">
+      <span class="no">${no}</span>
+      <span class="t"><b>${title}</b><i>${sub}</i></span>
+      <span class="eq" aria-hidden="true"><s></s><s></s><s></s></span>
+      <span class="dur">${fmt(dur)}</span>
+    </button>`;
+  li.querySelector('button').addEventListener('click', () => select(i, true));
+  list.appendChild(li);
+});
+
+function select(i, autoplay){
+  const [no,file,title,sub,dur] = TRACKS[i];
+  cur = i;
+  const src = 'audio/' + file;
+  if (!au.src.endsWith(file)) {
+    au.src = src;
+    au.load();
+  }
+  au.playbackRate = RATES[rateIdx];
+  nowNo.textContent = 'Track ' + no;
+  nowTitle.textContent = title;
+  nowSub.textContent = sub;
+  nowTime.textContent = '0:00 / ' + fmt(dur);
+  fill.style.width = '0%'; knob.style.left = '0%';
+  [...list.children].forEach((li, j) => {
+    li.classList.toggle('on', j === i);
+    if (j !== i) li.classList.remove('playing');
+  });
+  try { history.replaceState(null, '', '?track=' + no); } catch (e) {}
+  if (autoplay) {
+    const p = au.play();
+    if (p && p.catch) p.catch(() => {});
+  }
+}
+
+function toggle(){
+  if (cur < 0) return select(0, true);
+  if (au.paused) { const p = au.play(); if (p && p.catch) p.catch(()=>{}); }
+  else au.pause();
+}
+
+big.addEventListener('click', toggle);
+document.getElementById('prev').addEventListener('click', () => { if (cur > 0) select(cur - 1, au.paused ? false : true); });
+document.getElementById('next').addEventListener('click', () => { if (cur < TRACKS.length - 1) select(cur + 1, au.paused ? false : true); });
+rateBtn.addEventListener('click', () => {
+  rateIdx = (rateIdx + 1) % RATES.length;
+  au.playbackRate = RATES[rateIdx];
+  rateBtn.textContent = RATES[rateIdx] + '× speed';
+});
+
+au.addEventListener('play', () => {
+  bigIcon.innerHTML = PAUSE; big.setAttribute('aria-label','Pause');
+  [...list.children].forEach((li, j) => li.classList.toggle('playing', j === cur));
+});
+au.addEventListener('pause', () => {
+  bigIcon.innerHTML = PLAY; big.setAttribute('aria-label','Play');
+  [...list.children].forEach(li => li.classList.remove('playing'));
+});
+au.addEventListener('loadedmetadata', () => {
+  if (cur >= 0 && isFinite(au.duration)) nowTime.textContent = '0:00 / ' + fmt(au.duration);
+});
+au.addEventListener('timeupdate', () => {
+  const d = (isFinite(au.duration) && au.duration > 0) ? au.duration : (cur >= 0 ? TRACKS[cur][4] : 0);
+  const pct = d ? (au.currentTime / d * 100) : 0;
+  fill.style.width = pct + '%'; knob.style.left = pct + '%';
+  bar.setAttribute('aria-valuenow', Math.round(pct));
+  nowTime.textContent = fmt(au.currentTime) + ' / ' + fmt(d);
+});
+au.addEventListener('ended', () => {
+  if (cur < TRACKS.length - 1) select(cur + 1, true);
+});
+function seekAt(clientX){
+  const r = bar.getBoundingClientRect();
+  const d = au.duration || (cur >= 0 ? TRACKS[cur][4] : 0);
+  if (!d) return;
+  au.currentTime = Math.max(0, Math.min(1, (clientX - r.left) / r.width)) * d;
+}
+bar.addEventListener('click', e => seekAt(e.clientX));
+bar.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+    e.preventDefault();
+    au.currentTime = Math.max(0, au.currentTime + (e.key === 'ArrowRight' ? 5 : -5));
+  }
+});
+
+(function init(){
+  const q = new URLSearchParams(location.search).get('track');
+  let i = 0;
+  if (q) {
+    const n = String(q).replace(/\D/g,'').padStart(2,'0');
+    const found = TRACKS.findIndex(t => t[0] === n);
+    if (found >= 0) i = found;
+  }
+  select(i, false);
+})();
+</script>
+</body>
+</html>
