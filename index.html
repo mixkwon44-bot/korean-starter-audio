@@ -18,18 +18,25 @@
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
   body{
-    background:
-      radial-gradient(circle at 12px 12px, #A9D6EF 1.6px, transparent 1.7px) 0 0/28px 28px,
-      var(--cream);
+    background:var(--cream);
     color:var(--ink);
     font:16px/1.5 "Poppins",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
     padding:0 0 env(safe-area-inset-bottom);
     -webkit-font-smoothing:antialiased;
+    position:relative;
   }
-  .wrap{max-width:640px;margin:0 auto;padding:18px 16px 40px}
+  /* soft dot field behind the header only — keeps text areas clean */
+  body::before{
+    content:"";position:absolute;top:0;left:0;right:0;height:340px;z-index:0;pointer-events:none;
+    background-image:radial-gradient(circle at 11px 11px, rgba(169,214,239,.85) 1.5px, transparent 1.6px);
+    background-size:24px 24px;
+    -webkit-mask-image:linear-gradient(to bottom,#000 0,#000 45%,transparent 100%);
+    mask-image:linear-gradient(to bottom,#000 0,#000 45%,transparent 100%);
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:18px 16px 40px;position:relative;z-index:1}
   header{text-align:center;padding:14px 0 6px}
   .kicker{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);font-weight:600}
-  h1{font-size:24px;line-height:1.2;margin:8px 0 2px;font-weight:800;letter-spacing:-.01em}
+  h1{font-size:26px;line-height:1.2;margin:8px 0 2px;font-weight:800;letter-spacing:-.01em}
   h1 span{display:block;font-size:14px;font-weight:600;color:var(--pink-deep);letter-spacing:.02em;margin-top:4px}
   .chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0 4px}
   .chip{font-size:12px;font-weight:600;color:var(--ink);background:#fff;border:1.6px solid var(--ink);
@@ -64,7 +71,7 @@
   .iconbtn:disabled{opacity:.4;cursor:default}
   .rate{border:none;background:transparent;font:inherit;font-size:13px;font-weight:700;color:var(--pink-deep);cursor:pointer;padding:6px}
   /* ---------- list ---------- */
-  h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);
+  h2{font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:#7A7167;
      margin:22px 4px 10px;font-weight:700}
   ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
   li button{
