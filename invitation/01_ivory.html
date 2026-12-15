@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="김도현 · 이서연 결혼합니다">
+<meta property="og:description" content="2026년 5월 16일 토요일 오후 2시 · 더 채플">
+<meta property="og:image" content="img/flower.jpg">
+<title>김도현 · 이서연 결혼합니다</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBF8F3; --ink:#3A342E; --muted:#8C8278; --accent:#A98B5F; --line:#E4DBCC;
+    --serif:'Nanum Myeongjo','Gowun Batang',serif; --sans:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+    -webkit-font-smoothing:antialiased;line-height:1.75;font-size:16px}
+  .wrap{max-width:430px;margin:0 auto;background:var(--paper);overflow:hidden}
+  section{padding:64px 28px;opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
+  section.in{opacity:1;transform:none}
+  .eyebrow{font-family:var(--sans);font-size:10.5px;letter-spacing:.34em;color:var(--accent);text-transform:uppercase;text-align:center;margin-bottom:14px}
+  h2{font-size:19px;font-weight:700;letter-spacing:.02em;text-align:center;margin:0 0 22px}
+  p{margin:0 0 14px}
+  .center{text-align:center}
+  .muted{color:var(--muted);font-family:var(--sans);font-size:12.5px;letter-spacing:.04em}
+
+  /* hero */
+  .hero{position:relative;height:100svh;min-height:600px;padding:0;opacity:1;transform:none}
+  .hero img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,14,.18) 0%,rgba(20,17,14,.05) 35%,rgba(20,17,14,.55) 100%)}
+  .hero .inner{position:absolute;left:0;right:0;bottom:0;padding:0 28px 46px;color:#fff;text-align:center}
+  .hero .names{font-size:30px;letter-spacing:.14em;margin-bottom:6px;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+  .hero .names span{font-size:15px;letter-spacing:.1em;opacity:.9;display:block;margin:2px 0}
+  .hero .when{font-family:var(--sans);font-size:12.5px;letter-spacing:.18em;opacity:.92;margin-top:10px}
+  .scroll{position:absolute;left:50%;transform:translateX(-50%);bottom:18px;font-family:var(--sans);font-size:9.5px;letter-spacing:.3em;color:rgba(255,255,255,.75);animation:bob 2.4s infinite}
+  @keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+
+  /* countdown */
+  .count{padding:34px 28px;border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:26px}
+  .count div{text-align:center}
+  .count b{display:block;font-size:26px;font-weight:800;letter-spacing:.02em}
+  .count small{font-family:var(--sans);font-size:10px;letter-spacing:.18em;color:var(--muted)}
+
+  /* greeting */
+  .greet{padding-top:58px}
+  .greet .body{font-size:15.5px;line-height:2.05;text-align:center;color:#4A443D}
+  .parents{margin-top:26px;text-align:center;font-family:var(--sans);font-size:12.5px;color:var(--muted);line-height:2}
+  .parents b{color:var(--ink);font-weight:600}
+
+  /* couple */
+  .couple{display:flex;gap:18px;justify-content:center;align-items:flex-start;margin-top:8px}
+  .couple .who{text-align:center;font-family:var(--sans);font-size:12.5px;color:var(--muted);line-height:1.9}
+  .couple .who b{display:block;font-family:var(--serif);font-size:17px;color:var(--ink);letter-spacing:.06em;margin-bottom:2px}
+
+  /* story */
+  .story{border-top:1px solid var(--line)}
+  .tl{position:relative;margin:6px 0 0;padding-left:20px;border-left:1px solid var(--line)}
+  .tl .item{position:relative;padding:0 0 24px 4px;font-family:var(--sans);font-size:13px;color:#5A534B}
+  .tl .item:before{content:'';position:absolute;left:-25px;top:7px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+  .tl .item b{display:block;font-family:var(--serif);font-size:14.5px;color:var(--ink);margin-bottom:2px}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+  .gal img{width:100%;height:150px;object-fit:cover;display:block;cursor:zoom-in;filter:saturate(.94)}
+  .gal img:first-child{grid-column:1/3;height:220px}
+
+  /* map */
+  .place{text-align:center}
+  .place .name{font-size:17px;font-weight:700;margin-bottom:4px}
+  .place .addr{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:18px}
+  .btns{display:flex;gap:8px}
+  .btn{flex:1;display:block;padding:13px 0;border:1px solid var(--line);background:#fff;color:var(--ink);
+    font-family:var(--sans);font-size:12.5px;text-align:center;text-decoration:none;border-radius:2px;transition:.2s}
+  .btn:active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btn.solid{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+  /* account */
+  .acc{border:1px solid var(--line);background:#fff;padding:6px 16px;margin-bottom:10px}
+  .acc div.row{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-bottom:1px dashed var(--line);font-family:var(--sans);font-size:12.5px}
+  .acc div.row:last-child{border-bottom:0}
+  .acc .num{color:var(--muted);letter-spacing:.03em}
+  .copy{border:1px solid var(--line);background:transparent;color:var(--accent);font-family:var(--sans);
+    font-size:10.5px;padding:5px 9px;border-radius:2px;cursor:pointer}
+  .copy:active{background:var(--accent);color:#fff}
+
+  /* rsvp */
+  .rsvp{background:#F4EEE3;text-align:center}
+  .rsvp p{font-family:var(--sans);font-size:13px;color:#5A534B}
+
+  /* guestbook */
+  .gb{text-align:center;border-top:1px solid var(--line)}
+  .gb .box{border:1px solid var(--line);background:#fff;padding:22px 18px;font-family:var(--sans);font-size:13px;color:var(--muted)}
+
+  /* contact */
+  .contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;font-family:var(--sans);font-size:12.5px}
+  .contact a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+
+  footer{padding:40px 28px 56px;text-align:center;font-family:var(--sans);font-size:11px;color:var(--muted);letter-spacing:.06em;border-top:1px solid var(--line)}
+
+  /* lightbox */
+  #lb{position:fixed;inset:0;background:rgba(12,10,8,.94);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
+  #lb img{max-width:100%;max-height:100%;object-fit:contain}
+  #lb.on{display:flex}
+
+  /* music */
+  #bgm{position:fixed;right:14px;bottom:14px;z-index:60;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);
+    background:rgba(255,255,255,.86);backdrop-filter:blur(6px);color:var(--accent);font-size:16px;cursor:pointer;display:none}
+  #bgm.on{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- 표지 -->
+  <section class="hero">
+    <img src="img/flower.jpg" alt="">
+    <div class="veil"></div>
+    <div class="inner">
+      <div class="eyebrow" style="color:#EFE3CC">THE WEDDING DAY</div>
+      <div class="names">김도현<span>그리고</span>이서연</div>
+      <div class="when">2026. 05. 16. SAT  14:00</div>
+      <div class="when" style="opacity:.7;font-size:11px;margin-top:4px">더 채플 · 서울 성동구</div>
+    </div>
+    <div class="scroll">SCROLL</div>
+  </section>
+
+  <!-- 카운트다운 -->
+  <div class="count" id="count">
+    <div><b data-d>0</b><small>DAYS</small></div>
+    <div><b data-h>0</b><small>HOURS</small></div>
+    <div><b data-m>0</b><small>MIN</small></div>
+    <div><b data-s>0</b><small>SEC</small></div>
+  </div>
+
+  <!-- 인사말 -->
+  <section class="greet">
+    <div class="eyebrow">INVITATION</div>
+    <p class="body">
+      서로의 계절을 함께 걷기로 했습니다.<br>
+      봄볕이 좋은 날, 두 사람이 한 가족이 됩니다.<br>
+      오셔서 따뜻하게 지켜봐 주세요.
+    </p>
+    <div class="parents">
+      <b>김성호 · 박미경</b> 의 아들 <b>도현</b><br>
+      <b>이재훈 · 최영숙</b> 의 딸 <b>서연</b>
+    </div>
+  </section>
+
+  <!-- 신랑 신부 -->
+  <section>
+    <div class="couple">
+      <div class="who"><b>김도현</b>신랑<br>010-1234-5678</div>
+      <div class="who" style="padding-top:22px;color:var(--accent)">·</div>
+      <div class="who"><b>이서연</b>신부<br>010-8765-4321</div>
+    </div>
+  </section>
+
+  <!-- 우리의 이야기 -->
+  <section class="story">
+    <div class="eyebrow">OUR STORY</div>
+    <h2>우리가 만난 날들</h2>
+    <div class="tl">
+      <div class="item"><b>2021. 10</b>성수동 작은 카페에서 처음 만났습니다.</div>
+      <div class="item"><b>2022. 04</b>같이 다녀온 첫 여행, 제주.</div>
+      <div class="item"><b>2025. 12</b>겨울 바다에서 프러포즈.</div>
+      <div class="item"><b>2026. 05</b>그리고, 결혼합니다.</div>
+    </div>
+  </section>
+
+  <!-- 갤러리 -->
+  <section>
+    <div class="eyebrow">GALLERY</div>
+    <h2>사진</h2>
+    <div class="gal" id="gal">
+      <img src="img/hands.jpg" alt="">
+      <img src="img/rings.jpg" alt="">
+      <img src="img/table.jpg" alt="">
+      <img src="img/garden.jpg" alt="">
+      <img src="img/flower.jpg" alt="">
+    </div>
+  </section>
+
+  <!-- 오시는 길 -->
+  <section class="place">
+    <div class="eyebrow">LOCATION</div>
+    <h2>오시는 길</h2>
+    <div class="name">더 채플 3층</div>
+    <div class="addr">서울특별시 성동구 성수이로 00, 3층</div>
+    <div class="btns">
+      <a class="btn" href="https://map.kakao.com/link/search/서울 성동구 성수이로 00" target="_blank" rel="noopener">카카오맵</a>
+      <a class="btn" href="https://map.naver.com/p/search/서울 성동구 성수이로 00" target="_blank" rel="noopener">네이버지도</a>
+      <a class="btn" href="#" id="copyAddr">주소 복사</a>
+    </div>
+    <p class="muted" style="margin-top:18px">지하철 2호선 성수역 3번 출구 도보 5분<br>건물 지하 주차 2시간 무료</p>
+  </section>
+
+  <!-- 마음 전하실 곳 -->
+  <section>
+    <div class="eyebrow">GIFT</div>
+    <h2>마음 전하실 곳</h2>
+    <div class="acc">
+      <div class="row"><span>신랑 김도현</span><span class="num">국민 000-0000-0000 <button class="copy" data-copy="국민 000-0000-0000">복사</button></span></div>
+      <div class="row"><span>신부 이서연</span><span class="num">신한 000-000-000000 <button class="copy" data-copy="신한 000-000-000000">복사</button></span></div>
+    </div>
+    <p class="muted center">축의금은 마음만으로 충분합니다. 오시는 길이 더 소중합니다.</p>
+  </section>
+
+  <!-- 참석 여부 -->
+  <section class="rsvp">
+    <div class="eyebrow">RSVP</div>
+    <h2>참석 여부 전달</h2>
+    <p>원활한 진행을 위해 참석 여부를 미리 알려 주시면 감사하겠습니다.</p>
+    <div class="btns" style="margin-top:16px">
+      <a class="btn solid" href="sms:010-1234-5678?body=참석합니다. 성함 / 인원">참석 (문자)</a>
+      <a class="btn" href="sms:010-1234-5678?body=참석이 어렵습니다. 성함">불참 (문자)</a>
+    </div>
+  </section>
+
+  <!-- 방명록 -->
+  <section class="gb">
+    <div class="eyebrow">GUEST BOOK</div>
+    <h2>축하의 말</h2>
+    <div class="box">두 사람에게 남기고 싶은 말이 있다면 아래 버튼으로 전해 주세요.</div>
+    <div class="btns" style="margin-top:14px">
+      <a class="btn" href="sms:010-1234-5678?body=축하합니다! ">축하 메시지 보내기</a>
+    </div>
+  </section>
+
+  <!-- 연락 -->
+  <section>
+    <div class="eyebrow">CONTACT</div>
+    <h2>연락처</h2>
+    <div class="contact">
+      <a href="tel:01012345678">신랑 도현</a>
+      <a href="tel:01087654321">신부 서연</a>
+      <a href="tel:01011112222">신랑 측 혼주</a>
+      <a href="tel:01033334444">신부 측 혼주</a>
+    </div>
+  </section>
+
+  <footer>
+    도현 · 서연의 결혼식에 초대합니다<br>
+    <span style="opacity:.7">2026. 05. 16. SAT 2PM · 더 채플</span>
+  </footer>
+</div>
+
+<div id="lb"><img src="" alt=""></div>
+<button id="bgm" aria-label="배경음악">♪</button>
+
+<script>
+  /* ---------- 설정 ---------- */
+  const CONFIG = {
+    date: "2026-05-16T14:00:00+09:00",
+    address: "서울 성동구 성수이로 00",
+    bgm: ""            // mp3 경로를 넣으면 우측 하단 음악 버튼이 나타납니다
+  };
+
+  /* 카운트다운 */
+  (function(){
+    const t = new Date(CONFIG.date).getTime();
+    const q = s => document.querySelector(s);
+    function tick(){
+      const d = t - Date.now();
+      if (d <= 0) { document.getElementById('count').innerHTML = '<div style="font-family:var(--sans);font-size:12px;letter-spacing:.1em">오늘, 두 사람이 결혼합니다</div>'; return; }
+      q('[data-d]').textContent = Math.floor(d/86400000);
+      q('[data-h]').textContent = Math.floor(d%86400000/3600000);
+      q('[data-m]').textContent = Math.floor(d%3600000/60000);
+      q('[data-s]').textContent = Math.floor(d%60000/1000);
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+
+  /* 등장 애니메이션 */
+  (function(){
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), {threshold:.12});
+    document.querySelectorAll('section:not(.hero)').forEach(s => io.observe(s));
+  })();
+
+  /* 갤러리 라이트박스 */
+  (function(){
+    const lb = document.getElementById('lb'), im = lb.querySelector('img');
+    document.querySelectorAll('#gal img').forEach(g => g.addEventListener('click', () => {
+      im.src = g.src; lb.classList.add('on');
+    }));
+    lb.addEventListener('click', () => lb.classList.remove('on'));
+  })();
+
+  /* 복사 */
+  function copy(text, btn){
+    const done = () => { if(!btn) return; const o = btn.textContent; btn.textContent = '복사됨'; setTimeout(()=>btn.textContent=o, 1400); };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done).catch(() => fallback(text, done));
+    } else { fallback(text, done); }
+  }
+  function fallback(text, done){
+    const ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch(e){ alert(text); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => copy(b.dataset.copy, b)));
+  document.getElementById('copyAddr').addEventListener('click', e => { e.preventDefault(); copy(CONFIG.address, null); alert('주소를 복사했습니다.'); });
+
+  /* 배경음악 */
+  if (CONFIG.bgm) {
+    const btn = document.getElementById('bgm');
+    const audio = new Audio(CONFIG.bgm); audio.loop = true;
+    btn.classList.add('on');
+    btn.addEventListener('click', () => { if (audio.paused) { audio.play(); btn.style.opacity = 1; } else { audio.pause(); btn.style.opacity = .55; } });
+  }
+</script>
+</body>
+</html>

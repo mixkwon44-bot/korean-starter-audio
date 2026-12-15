@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모바일 청첩장 템플릿 3종 — 미리보기</title>
+<style>
+  body{margin:0;background:#14161A;color:#F2EDE4;font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;padding:28px}
+  h1{font-size:19px;font-weight:500;letter-spacing:.02em;margin:0 0 6px;text-align:center}
+  p{color:#9A968E;font-size:12.5px;margin:0 0 26px;text-align:center}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:720px;width:100%}
+  a.card{display:block;text-decoration:none;color:inherit;background:#1D2026;border:1px solid #2A2E35;border-radius:10px;overflow:hidden}
+  a.card img{width:100%;height:180px;object-fit:cover;display:block;filter:brightness(.9)}
+  a.card .t{padding:12px 14px}
+  a.card b{display:block;font-size:14px;font-weight:500;margin-bottom:3px}
+  a.card span{font-size:11.5px;color:#9A968E}
+  footer{margin-top:26px;color:#5E5B56;font-size:11px}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}a.card img{height:150px}}
+</style>
+</head>
+<body>
+  <h1>모바일 청첩장 템플릿 3종</h1>
+  <p>폰에서 열어 실제 화면으로 확인해 보세요. (예시 데이터)</p>
+  <div class="grid">
+    <a class="card" href="01_ivory.html"><img src="img/flower.jpg" alt=""><div class="t"><b>01 · Ivory</b><span>클래식 세리프 · 크림</span></div></a>
+    <a class="card" href="02_sage.html"><img src="img/garden.jpg" alt=""><div class="t"><b>02 · Sage</b><span>모던 미니멀 · 세이지</span></div></a>
+    <a class="card" href="03_midnight.html"><img src="img/table.jpg" alt=""><div class="t"><b>03 · Midnight</b><span>다크 에디토리얼 · 골드</span></div></a>
+  </div>
+  <footer>토끼작업실 · 모바일 청첩장 제작</footer>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:title" content="2026.05.16 — 도현 & 서연">
+<meta property="og:image" content="img/table.jpg">
+<title>2026.05.16 — 도현 &amp; 서연</title>
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#121316; --bg2:#191B1F; --ink:#F2EDE4; --muted:#9A968E; --gold:#C6A972; --line:rgba(242,237,228,.16);
+    --serif:'Nanum Myeongjo',serif; --en:'Cormorant Garamond',serif; --sans:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);line-height:1.85;font-size:15px}
+  .wrap{max-width:430px;margin:0 auto;background:var(--bg);overflow:hidden}
+  section{padding:64px 26px;position:relative}
+  .num{font-family:var(--en);font-size:13px;letter-spacing:.3em;color:var(--gold);margin-bottom:12px}
+  h2{font-size:20px;font-weight:400;letter-spacing:.06em;margin:0 0 20px}
+  p{margin:0 0 12px;color:#CFC9BF}
+  .muted{color:var(--muted);font-family:var(--sans);font-size:12px;letter-spacing:.04em}
+
+  /* hero */
+  .hero{padding:0;height:100svh;min-height:620px;position:relative}
+  .hero .bg{position:absolute;inset:0}
+  .hero .bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.5) saturate(.85)}
+  .hero .bg:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,19,22,.55),rgba(18,19,22,.15) 40%,rgba(18,19,22,.92))}
+  .hero .in{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:0 26px 52px}
+  .hero .en{font-family:var(--en);font-size:12px;letter-spacing:.42em;color:var(--gold);margin-bottom:18px}
+  .hero .big{font-family:var(--en);font-size:64px;line-height:.95;letter-spacing:.02em;color:var(--ink)}
+  .hero .big small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.3em;color:var(--muted);margin-top:12px}
+  .hero .names{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;letter-spacing:.16em}
+  .hero .names span{color:var(--gold);padding:0 10px}
+
+  .count{display:flex;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .count div{flex:1;text-align:center;padding:16px 0;border-right:1px solid var(--line)}
+  .count div:last-child{border-right:0}
+  .count b{display:block;font-family:var(--en);font-size:22px;letter-spacing:.04em}
+  .count small{font-family:var(--sans);font-size:9px;letter-spacing:.2em;color:var(--muted)}
+
+  .inv .lead{font-size:16px;line-height:2.1;color:#DCD6CB}
+  .fam{margin-top:24px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted);line-height:2.1}
+  .fam b{color:var(--ink);font-weight:400}
+
+  .duo{display:flex;gap:14px}
+  .duo .p{flex:1}
+  .duo .p .ph{aspect-ratio:3/4;overflow:hidden;background:#22252A}
+  .duo .p .ph img{width:100%;height:100%;object-fit:cover;filter:brightness(.86)}
+  .duo .p b{display:block;margin-top:12px;font-size:15px;letter-spacing:.06em}
+  .duo .p span{font-family:var(--sans);font-size:11px;color:var(--muted)}
+
+  .tl{border-left:1px solid var(--line);padding-left:18px;margin-top:4px}
+  .tl div{padding-bottom:20px;font-size:13.5px;color:#C9C3B8}
+  .tl div b{display:block;font-family:var(--en);font-size:13px;letter-spacing:.12em;color:var(--gold);margin-bottom:2px}
+
+  .gal{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .gal img{width:100%;height:160px;object-fit:cover;display:block;filter:brightness(.88);cursor:zoom-in}
+  .gal img:nth-child(3){grid-column:1/3;height:220px}
+
+  .place{border:1px solid var(--line);padding:20px}
+  .place .nm{font-size:17px;letter-spacing:.04em}
+  .place .ad{font-family:var(--sans);font-size:12px;color:var(--muted);margin:4px 0 16px}
+  .place .row{display:flex;gap:8px}
+  .place a{flex:1;text-align:center;padding:12px 0;font-family:var(--sans);font-size:12px;
+    color:var(--gold);text-decoration:none;border:1px solid var(--line)}
+  .place a:active{background:var(--gold);color:#121316}
+
+  .acc{border-top:1px solid var(--line)}
+  .acc .r{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1px solid var(--line);
+    font-family:var(--sans);font-size:12.5px}
+  .acc .r .n{color:var(--muted);font-family:var(--en);letter-spacing:.06em;font-size:13px}
+  .cp{border:1px solid var(--line);background:transparent;color:var(--gold);font-family:var(--sans);font-size:10.5px;
+    padding:5px 10px;cursor:pointer;letter-spacing:.06em}
+  .cp:active{background:var(--gold);color:#121316}
+
+  .rsvp{background:var(--bg2);text-align:center}
+  .rsvp .row{display:flex;gap:10px;margin-top:18px}
+  .rsvp a{flex:1;padding:15px 0;font-family:var(--sans);font-size:12.5px;letter-spacing:.06em;
+    text-decoration:none;color:var(--gold);border:1px solid var(--gold)}
+  .rsvp a.solid{background:var(--gold);color:#121316}
+  .gb{border:1px dashed var(--line);padding:20px;font-family:var(--sans);font-size:12.5px;color:var(--muted)}
+
+  .ct{display:flex;flex-wrap:wrap;gap:8px;font-family:var(--sans);font-size:12px}
+  .ct a{color:var(--gold);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:2px}
+  footer{padding:40px 26px 52px;border-top:1px solid var(--line);text-align:center;font-family:var(--en);
+    font-size:12px;letter-spacing:.24em;color:var(--muted)}
+
+  #lb{position:fixed;inset:0;background:rgba(8,9,10,.96);display:none;align-items:center;justify-content:center;z-index:99;padding:14px}
+  #lb.on{display:flex}
+  #lb img{max-width:100%;max-height:100%;object-fit:contain}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <section class="hero">
+    <div class="bg"><img src="img/table.jpg" alt=""></div>
+    <div class="in">
+      <div class="en">WE ARE GETTING MARRIED</div>
+      <div class="big">05.16<small>2026 · SATURDAY · 2PM</small></div>
+      <div class="names">김도현 <span>·</span> 이서연</div>
+    </div>
+  </section>
+
+  <div class="count" id="count">
+    <div><b data-d>0</b><small>DAYS</small></div>
+    <div><b data-h>0</b><small>HOURS</small></div>
+    <div><b data-m>0</b><small>MIN</small></div>
+    <div><b data-s>0</b><small>SEC</small></div>
+  </div>
+
+  <section class="inv">
+    <div class="num">01 / INVITATION</div>
+    <h2>초대합니다</h2>
+    <p class="lead">어두운 계절도 함께 지나왔습니다.<br>이제, 밝은 날들을 함께 세어 가려 합니다.<br>그 시작의 자리에 오셔서<br>잔잔히 축복해 주세요.</p>
+    <div class="fam">
+      <b>김성호 · 박미경</b>의 아들 <b>도현</b><br>
+      <b>이재훈 · 최영숙</b>의 딸 <b>서연</b>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">02 / TWO OF US</div>
+    <h2>두 사람</h2>
+    <div class="duo">
+      <div class="p"><div class="ph"><img src="img/hands.jpg" alt=""></div><b>김도현</b><span>GROOM</span></div>
+      <div class="p"><div class="ph"><img src="img/flower.jpg" alt=""></div><b>이서연</b><span>BRIDE</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">03 / OUR STORY</div>
+    <h2>지나온 날들</h2>
+    <div class="tl">
+      <div><b>2021.10</b>성수동 카페에서 처음 인사했습니다.</div>
+      <div><b>2022.04</b>첫 여행, 제주의 바람.</div>
+      <div><b>2025.12</b>겨울 바다에서 프러포즈.</div>
+      <div><b>2026.05</b>가족이 됩니다.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">04 / GALLERY</div>
+    <h2>사진</h2>
+    <div class="gal" id="gal">
+      <img src="img/rings.jpg" alt="">
+      <img src="img/garden.jpg" alt="">
+      <img src="img/hands.jpg" alt="">
+      <img src="img/flower.jpg" alt="">
+      <img src="img/table.jpg" alt="">
+    </div>
+  </section>
+
+  <section>
+    <div class="num">05 / LOCATION</div>
+    <h2>오시는 길</h2>
+    <div class="place">
+      <div class="nm">더 채플 3층</div>
+      <div class="ad">서울 성동구 성수이로 00</div>
+      <div class="row">
+        <a href="https://map.kakao.com/link/search/서울 성동구 성수이로 00" target="_blank" rel="noopener">카카오맵</a>
+        <a href="https://map.naver.com/p/search/서울 성동구 성수이로 00" target="_blank" rel="noopener">네이버지도</a>
+        <a href="#" id="copyAddr">주소 복사</a>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:14px">2호선 성수역 3번 출구 도보 5분 · 지하 주차 2시간</p>
+  </section>
+
+  <section>
+    <div class="num">06 / GIFT</div>
+    <h2>마음 전하실 곳</h2>
+    <div class="acc">
+      <div class="r"><span>신랑 김도현</span><span class="n">국민 000-0000-0000</span><button class="cp" data-copy="국민 000-0000-0000">COPY</button></div>
+      <div class="r"><span>신부 이서연</span><span class="n">신한 000-000-000000</span><button class="cp" data-copy="신한 000-000-000000">COPY</button></div>
+    </div>
+  </section>
+
+  <section class="rsvp">
+    <div class="num">07 / RSVP</div>
+    <h2>참석 여부</h2>
+    <p class="muted">5월 2일까지 알려 주세요.</p>
+    <div class="row">
+      <a class="solid" href="sms:010-1234-5678?body=참석합니다. 성함 / 인원">참석합니다</a>
+      <a href="sms:010-1234-5678?body=참석이 어렵습니다. 성함">어렵습니다</a>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">08 / GUEST BOOK</div>
+    <h2>축하의 말</h2>
+    <div class="gb">남기고 싶은 한마디를 문자로 보내 주세요. 결혼식 날 두 사람이 함께 읽습니다.</div>
+    <div style="margin-top:14px"><a class="cp" style="text-decoration:none;padding:11px 16px;display:inline-block" href="sms:010-1234-5678?body=축하합니다! ">메시지 보내기</a></div>
+  </section>
+
+  <section>
+    <div class="num">09 / CONTACT</div>
+    <h2>연락처</h2>
+    <div class="ct">
+      <a href="tel:01012345678">신랑 도현</a>
+      <a href="tel:01087654321">신부 서연</a>
+      <a href="tel:01011112222">신랑 측 혼주</a>
+      <a href="tel:01033334444">신부 측 혼주</a>
+    </div>
+  </section>
+
+  <footer>2026 · 05 · 16 &nbsp;·&nbsp; DOHYUN &amp; SEOYEON</footer>
+</div>
+
+<div id="lb"><img src="" alt=""></div>
+
+<script>
+  const CONFIG = { date:"2026-05-16T14:00:00+09:00", address:"서울 성동구 성수이로 00" };
+  (function(){
+    const t = new Date(CONFIG.date).getTime(), q = s => document.querySelector(s);
+    function tick(){
+      const d = t - Date.now();
+      if (d <= 0){ document.getElementById('count').innerHTML = '<div style="flex:1;text-align:center;padding:16px;font-size:12px;color:#C6A972">오늘, 두 사람이 결혼합니다</div>'; return; }
+      q('[data-d]').textContent = Math.floor(d/86400000);
+      q('[data-h]').textContent = Math.floor(d%86400000/3600000);
+      q('[data-m]').textContent = Math.floor(d%3600000/60000);
+      q('[data-s]').textContent = Math.floor(d%60000/1000);
+      setTimeout(tick, 1000);
+    }
+    tick();
+  })();
+  (function(){
+    const lb = document.getElementById('lb'), im = lb.querySelector('img');
+    document.querySelectorAll('#gal img').forEach(g => g.addEventListener('click', () => { im.src = g.src; lb.classList.add('on'); }));
+    lb.addEventListener('click', () => lb.classList.remove('on'));
+  })();
+  function copy(text, btn){
+    const done = () => { if(!btn) return; const o = btn.textContent; btn.textContent='복사됨'; setTimeout(()=>btn.textContent=o,1400); };
+    if (navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(text).then(done).catch(()=>fallback(text,done)); }
+    else fallback(text, done);
+  }
+  function fallback(text, done){
+    const ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); done(); }catch(e){ alert(text); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => copy(b.dataset.copy, b)));
+  document.getElementById('copyAddr').addEventListener('click', e => { e.preventDefault(); copy(CONFIG.address, null); alert('주소를 복사했습니다.'); });
+</script>
+</body>
+</html>
